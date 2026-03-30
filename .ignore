@@ -1,0 +1,56 @@
+#################################
+# SISTEMA OPERATIVO
+#################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#################################
+# LOGS
+#################################
+*.log
+error_log
+
+#################################
+# XAMPP / ENTORNO LOCAL
+#################################
+xampp/
+tmp/
+logs/
+
+#################################
+# WORDPRESS CACHE Y TEMPORALES
+#################################
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/advanced-cache.php
+
+#################################
+# ARCHIVOS SUBIDOS PESADOS (opcional)
+#################################
+# Si no quieres subir imágenes:
+# wp-content/uploads/
+
+#################################
+# CONFIGURACION LOCAL (IMPORTANTE)
+#################################
+wp-config.php
+
+#################################
+# DEPENDENCIAS (si algún plugin usa npm/composer)
+#################################
+node_modules/
+vendor/
+
+#################################
+# IDEs
+#################################
+.vscode/
+.idea/
+
+#################################
+# ARCHIVOS TEMPORALES
+#################################
+*.tmp
+*.swp
